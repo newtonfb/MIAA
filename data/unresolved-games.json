@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "note": "Known MIAA scoreboard fixtures and PDF unscored rows only; unverified fixtures may never have been played. No claim of complete statewide schedule.",
   "sports": {
     "football": {
@@ -66,7 +66,7 @@
     "boys-soccer": {
       "cutoff": "2026-11-03",
       "source": "MIAA scoreboard plus official unscored ledger",
-      "feedStatus": "ok",
+      "feedStatus": "unavailable",
       "verifiedRelease": "2026-11-03",
       "knownScheduledWithoutFinal": 0,
       "overdueCount": 0,
