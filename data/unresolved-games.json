@@ -138,18 +138,18 @@
         {
           "date": "2026-11-03",
           "teams": [
-            "Chicopee",
-            "Pittsfield"
-          ],
-          "reason": "scrimmage"
-        },
-        {
-          "date": "2026-11-03",
-          "teams": [
             "Collegiate Charter of Low.",
             "Lowell Catholic"
           ],
           "reason": "no reported final"
+        },
+        {
+          "date": "2026-11-03",
+          "teams": [
+            "Pittsfield",
+            "Chicopee"
+          ],
+          "reason": "scrimmage"
         },
         {
           "date": "2026-11-03",
