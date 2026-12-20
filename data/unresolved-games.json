@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "note": "Known MIAA scoreboard fixtures and PDF unscored rows only; unverified fixtures may never have been played. No claim of complete statewide schedule.",
   "sports": {
     "football": {
@@ -138,18 +138,18 @@
         {
           "date": "2026-11-03",
           "teams": [
-            "Collegiate Charter of Low.",
-            "Lowell Catholic"
+            "Chicopee",
+            "Pittsfield"
           ],
-          "reason": "no reported final"
+          "reason": "scrimmage"
         },
         {
           "date": "2026-11-03",
           "teams": [
-            "Pittsfield",
-            "Chicopee"
+            "Collegiate Charter of Low.",
+            "Lowell Catholic"
           ],
-          "reason": "scrimmage"
+          "reason": "no reported final"
         },
         {
           "date": "2026-11-03",
